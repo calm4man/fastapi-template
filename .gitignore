@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+*.env
+
+# Poetry / venv
+.env
+.venv/
+venv/
+.venv/
+poetry.lock
+
+# Pytest
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Docker
+*.dockerignore
+*.docker
